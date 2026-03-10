@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+}
+header{
+    width: 100%;
+    background-color: #dcdfe4;
+    height: 50px;
+}
+
+ol{
+    position: relative;
+    list-style-type: none;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 30%;
+    margin: 0px auto;
+    top: 15px;
+    color: gray;
+}
+li{
+    position: absolute;   
+    border-right: 1px solid black;
+    padding-right: 3px;
+}
+li:nth-child(1){
+    left:12%;
+}
+li:nth-child(2){
+    left:26%;
+}
+li:nth-child(3){
+    left:42%;
+}
+li:nth-child(4){
+    left:60%;
+}
+li:nth-child(5){
+    left:78%;
+}
+li:hover{
+    color: blue;
+    border-right-color: blue;
+    top: -5px;
+}
